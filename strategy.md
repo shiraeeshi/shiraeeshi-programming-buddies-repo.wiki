@@ -9,3 +9,11 @@ The ideal should be : crash tutorial -> starting projects. And it would be a goo
 One can always spend his own time learning more about the language if he is interested. But let's not think we need to read 1000 pages textbooks to start doing projects. We are not programming language lawyers, after all.
 
 ***
+
+I think the strategy should cover both theoretical and practical stuff: theoretical is about general subjects that we can translate to various languages and tech stacks, practical is about how to do things, for example, how to use a debugger, a profiler, how to create a project, etc.
+For example, I want to be able to test the performance of a web application under load, I want to be able to create load and measure throughput, latency, etc.
+I think theoretical and practical stuff is each divided to strategic and tactical
+strategic is about big picture, long-term goals
+tactical is about details
+
+***
