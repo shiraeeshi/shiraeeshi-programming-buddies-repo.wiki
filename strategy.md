@@ -10,10 +10,13 @@ One can always spend his own time learning more about the language if he is inte
 
 ***
 
-I think the strategy should cover both theoretical and practical stuff: theoretical is about general subjects that we can translate to various languages and tech stacks, practical is about how to do things, for example, how to use a debugger, a profiler, how to create a project, etc.
+I think the strategy should cover both theoretical and practical stuff:
+ * theoretical is about general subjects that we can translate to various languages and tech stacks,
+ * practical is about how to do things, for example, how to use a debugger, a profiler, how to create a project, etc.
 For example, I want to be able to test the performance of a web application under load, I want to be able to create load and measure throughput, latency, etc.
+
 I think theoretical and practical stuff is each divided to strategic and tactical
-strategic is about big picture, long-term goals
-tactical is about details
+ * strategic is about big picture, long-term goals
+ * tactical is about details
 
 ***
