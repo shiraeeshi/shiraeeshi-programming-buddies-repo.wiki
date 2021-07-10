@@ -20,3 +20,5 @@ I think theoretical and practical stuff is each divided to strategic and tactica
  * tactical is about details
 
 ***
+
+"Things to do" section. A list of things to do: project ideas, challenges, exercises, etc. Also links to pages, images with lists of things to do.
